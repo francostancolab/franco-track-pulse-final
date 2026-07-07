@@ -1,0 +1,123 @@
+{
+  "name": "Listing",
+  "type": "object",
+  "properties": {
+    "ticker": {
+      "type": "string",
+      "description": "Token ticker symbol"
+    },
+    "dexscreener_api": {
+      "type": "string",
+      "description": "DexScreener pair/token URL or API endpoint"
+    },
+    "name": {
+      "type": "string",
+      "description": "Token name"
+    },
+    "description": {
+      "type": "string",
+      "description": "About the project"
+    },
+    "website_url": {
+      "type": "string",
+      "description": "Official website link"
+    },
+    "twitter_url": {
+      "type": "string",
+      "description": "Official X / Twitter link"
+    },
+    "submitter_email": {
+      "type": "string",
+      "description": "Submitter email"
+    },
+    "submitter_name": {
+      "type": "string",
+      "description": "Submitter display name"
+    },
+    "submitter_solana_address": {
+      "type": "string",
+      "description": "Submitter's registered Solana wallet address"
+    },
+    "tx_hash": {
+      "type": "string",
+      "description": "Solana transaction hash as payment proof"
+    },
+    "payment_screenshot_url": {
+      "type": "string",
+      "description": "URL of the uploaded payment screenshot"
+    },
+    "type": {
+      "type": "string",
+      "enum": [
+        "free",
+        "paid",
+        "auto"
+      ],
+      "default": "free",
+      "description": "Listing type"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "pending",
+        "approved",
+        "rejected"
+      ],
+      "default": "pending",
+      "description": "Admin review status"
+    },
+    "paid": {
+      "type": "boolean",
+      "default": false,
+      "description": "Payment confirmed by admin"
+    },
+    "admin_note": {
+      "type": "string",
+      "description": "Admin note for rejection/approval"
+    },
+    "chain": {
+      "type": "string",
+      "description": "Blockchain chain"
+    },
+    "pair_address": {
+      "type": "string",
+      "description": "Pair address from DexScreener"
+    },
+    "price_usd": {
+      "type": "string",
+      "description": "Cached price"
+    },
+    "logo_url": {
+      "type": "string",
+      "description": "Token logo URL"
+    },
+    "liquidity_usd": {
+      "type": "number",
+      "description": "Latest liquidity in USD"
+    },
+    "volume_h24": {
+      "type": "number",
+      "description": "Latest 24h volume"
+    },
+    "market_cap": {
+      "type": "number",
+      "description": "Market cap in USD"
+    },
+    "price_change_h24": {
+      "type": "number",
+      "description": "Price change % in 24h"
+    },
+    "zero_activity_since": {
+      "type": "string",
+      "description": "ISO timestamp when liquidity/volume first hit zero"
+    },
+    "trending_since": {
+      "type": "string",
+      "description": "ISO timestamp when coin first entered top trending"
+    }
+  },
+  "required": [
+    "ticker",
+    "dexscreener_api"
+  ]
+}
